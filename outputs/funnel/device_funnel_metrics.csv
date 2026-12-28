@@ -1,0 +1,5 @@
+device_type,view_product_users,add_to_cart_users,begin_checkout_users,purchase_users,view_to_cart_pct,cart_to_checkout_pct,checkout_to_purchase_pct,overall_conversion_pct,overall_abandonment_pct
+All Users,10000,8162,6934,6093,81.62,84.95,87.87,60.93,39.07
+Desktop,4784,3884,3285,2884,81.19,84.58,87.79,60.28,39.72
+Mobile,4409,3596,3069,2692,81.56,85.34,87.72,61.06,38.94
+Tablet,807,682,580,517,84.51,85.04,89.14,64.06,35.94

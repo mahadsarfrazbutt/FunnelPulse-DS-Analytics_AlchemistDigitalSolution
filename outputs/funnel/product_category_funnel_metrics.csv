@@ -1,0 +1,10 @@
+product_category,view_product_users,add_to_cart_users,begin_checkout_users,purchase_users,view_to_cart_pct,cart_to_checkout_pct,checkout_to_purchase_pct,overall_conversion_pct,overall_abandonment_pct
+All Users,10000,8162,6934,6093,81.62,84.95,87.87,60.93,39.07
+Bags & Accessories,835,665,552,476,79.64,83.01,86.23,57.01,42.99
+Garden & Outdoor,636,526,454,396,82.7,86.31,87.22,62.26,37.74
+Home Decor,2375,1956,1694,1493,82.36,86.61,88.13,62.86,37.14
+Kitchen & Dining,1702,1427,1238,1121,83.84,86.76,90.55,65.86,34.14
+Other / Uncategorized,2376,1898,1566,1359,79.88,82.51,86.78,57.2,42.8
+Seasonal & Holiday,658,534,440,384,81.16,82.4,87.27,58.36,41.64
+Stationery & Gifts,1202,978,838,736,81.36,85.69,87.83,61.23,38.77
+Toys & Games,216,178,152,128,82.41,85.39,84.21,59.26,40.74
