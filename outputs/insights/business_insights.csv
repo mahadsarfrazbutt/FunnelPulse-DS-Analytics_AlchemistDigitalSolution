@@ -1,0 +1,7 @@
+insight_key,finding
+largest_absolute_bottleneck,"View Product -> Add to Cart loses the most customers (1,838 users, 18.38% drop-off)."
+highest_relative_dropoff,View Product -> Add to Cart has the highest relative abandonment rate (18.38%).
+weakest_device,"Desktop has the lowest overall conversion (60.28%, n=4,784)."
+highest_abandonment_traffic,"Email has the highest abandonment (39.87%, n=750)."
+best_product_category,"Kitchen & Dining has the highest overall conversion (65.86%, n=1,702)."
+hypothetical_revenue_scenario,"A 10.0% drop-off reduction at View Product -> Add to Cart implies ~137.21 additional conversions (~GBP 64,485.96 at historical AOV GBP 469.98)."
