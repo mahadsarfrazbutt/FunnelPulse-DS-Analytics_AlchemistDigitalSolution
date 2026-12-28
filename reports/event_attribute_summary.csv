@@ -1,0 +1,18 @@
+attribute,value,event_count,event_pct
+device_type,Desktop,28854,47.81
+device_type,Mobile,26400,43.74
+device_type,Tablet,5103,8.45
+traffic_source,Organic Search,18517,30.68
+traffic_source,Paid Search,12070,20.0
+traffic_source,Direct,9610,15.92
+traffic_source,Social Media,9501,15.74
+traffic_source,Referral,5987,9.92
+traffic_source,Email,4672,7.74
+product_category,Home Decor,14859,24.62
+product_category,Other / Uncategorized,13579,22.5
+product_category,Kitchen & Dining,11207,18.57
+product_category,Stationery & Gifts,7043,11.67
+product_category,Bags & Accessories,4567,7.57
+product_category,Seasonal & Holiday,4175,6.92
+product_category,Garden & Outdoor,3685,6.11
+product_category,Toys & Games,1242,2.06

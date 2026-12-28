@@ -1,0 +1,19 @@
+metric,value
+original_record_count,1067371
+removed_duplicates,34335
+processed_record_count,1033036
+valid_purchase_rows_all,1007912
+valid_purchase_rows_identified,779425
+unique_customers_all_rows,5942
+unique_customers_valid_purchases,5878
+unique_valid_invoices_all,40076
+unique_valid_invoices_identified,36969
+cancelled_rows,19104
+cancelled_invoices,8292
+return_rows,3393
+invalid_or_adjustment_rows,6020
+missing_customer_id_rows,235151
+missing_description_rows,4275
+missing_invoice_date_rows,0
+date_min,2009-12-01 07:45:00
+date_max,2011-12-09 12:50:00

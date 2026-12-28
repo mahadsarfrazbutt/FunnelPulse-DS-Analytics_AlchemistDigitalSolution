@@ -1,0 +1,30 @@
+DATA QUALITY & VALIDATION SUMMARY
+=================================
+Total validation checks: 16 | Failed: 0
+
+Historical vs. Synthetic Breakdown:
+- Clean UCI transaction rows: 1,033,036 (identified customers: 5,942, anonymous rows: 235,151)
+- Customer events: 60,357 across 10,000 users (4,122 synthetic-only) and 18,791 sessions
+  * uci_transaction (historical purchases): 10,878
+  * synthetic_behavior (simulated browsing/cart/checkout): 49,264
+  * synthetic_purchase (simulated synthetic-user purchases): 215
+- Abandoned sessions (no purchase event): 7,698
+- Synthetic A/B experiment (EXP_CHECKOUT_V1): control=5,065, variant=4,935, events=19,567
+
+Validation Checks:
+[PASS] raw_workbook_exists: size_bytes=45622278
+[PASS] valid_purchases_positive_qty_price: 0 valid rows with qty<=0 or price<=0
+[PASS] cancellations_excluded_from_valid: 0 cancelled/return rows marked valid
+[PASS] customer_events_unique_ids: dups=0
+[PASS] customer_events_no_missing_ts: missing=0
+[PASS] customer_events_valid_types: invalid=0
+[PASS] customer_events_valid_sources: invalid=0
+[PASS] customer_events_chronological: neg_gaps=0
+[PASS] customer_events_invoice_only_on_purchase: violations=0
+[PASS] uci_event_invoices_exist_in_items: orphan_invoices=0
+[PASS] exp_assignments_unique_users: dups=0
+[PASS] exp_results_unique_users: dups=0
+[PASS] exp_events_match_assignments: mismatches=0
+[PASS] exp_events_chronological: neg_gaps=0
+[PASS] exp_converted_matches_purchases: converted=1120
+[PASS] exp_no_historical_user_leakage: overlap=0
