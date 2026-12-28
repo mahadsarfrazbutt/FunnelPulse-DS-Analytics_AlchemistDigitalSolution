@@ -1,4 +1,0 @@
-transition,from_stage,to_stage,users_entering,users_progressing,absolute_dropoff,conversion_rate_pct,relative_dropoff_pct,is_largest_absolute_loss,is_highest_relative_dropoff
-View Product -> Add to Cart,view_product,add_to_cart,10000,8162,1838,81.62,18.38,True,True
-Add to Cart -> Begin Checkout,add_to_cart,begin_checkout,8162,6934,1228,84.95,15.05,False,False
-Begin Checkout -> Purchase,begin_checkout,purchase,6934,6093,841,87.87,12.13,False,False
